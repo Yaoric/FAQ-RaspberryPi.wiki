@@ -19,7 +19,8 @@ Was sind die häufigsten Anwendungsfälle?
   * Ambilight
   * Calibre (eBook-Manager)
   * AirPlay/Spotify-Empfänger
-  * Kodi
+  * Kodi (LibreELEC)
+  * Volumio (Jukebox)
 * Entwicklung
   * Gitea (Git Repository Manager)
   * Octoprint
