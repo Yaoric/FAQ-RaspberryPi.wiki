@@ -15,12 +15,13 @@ Was sind die häufigsten Anwendungsfälle?
 * Anwendungen
   * Bitwarden
   * Vaultwarden
-  * Nextcloud
+  * Nextcloud (Fileshare & Collaboration)
   * Ambilight
   * Calibre (eBook-Manager)
   * AirPlay/Spotify-Empfänger
   * Kodi (LibreELEC)
   * Volumio (Jukebox)
+  * OpenMediaVault (NAS)
 * Entwicklung
   * Gitea (Git Repository Manager)
   * Octoprint
