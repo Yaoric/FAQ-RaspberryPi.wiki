@@ -1,22 +1,22 @@
 Was sind die häufigsten Anwendungsfälle?
 
 * SmartHome
-  * ioBroker
-  * HomeAssisten
-  * RasperryMatic, RedMatic
-  * FHEM
-  * Grafana
+  * [ioBroker](https://www.iobroker.net/)
+  * [HomeAssistent](https://www.home-assistant.io/)
+  * [RasperryMatic, RedMatic](https://raspberrymatic.de/de/home/)
+  * [FHEM](https://fhem.de/)
+  * [Grafana](https://grafana.com/)
 * Netzwerk
-  * Adguard Home
-  * PiHole
+  * [Adguard Home](https://adguard.com/de/adguard-home/overview.html)
+  * [PiHole](https://pi-hole.net/)
   * WireGuard-APN
   * Unifi-Controller
   * Icinga (Netzwerkmonitoring)
   * CheckMk
 * Anwendungen
-  * Bitwarden
+  * [Bitwarden](https://bitwarden.com/)
   * Vaultwarden
-  * Nextcloud (Fileshare & Collaboration)
+  * [Nextcloud](https://nextcloud.com/) (Fileshare & Collaboration)
   * Ambilight
   * Calibre (eBook-Manager)
   * AirPlay/Spotify-Empfänger
@@ -26,4 +26,4 @@ Was sind die häufigsten Anwendungsfälle?
   * Wallabag (Pocket-Alternative)
 * Entwicklung
   * Gitea (Git Repository Manager)
-  * Octoprint
+  * [Octoprint](https://octoprint.org/)
