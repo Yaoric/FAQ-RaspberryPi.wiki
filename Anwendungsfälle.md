@@ -28,3 +28,4 @@ Was sind die häufigsten Anwendungsfälle?
 * Entwicklung
   * Gitea (Git Repository Manager)
   * [Octoprint](https://octoprint.org/)
+  * Kubernetes Cluster
