@@ -24,6 +24,7 @@ Was sind die häufigsten Anwendungsfälle?
   * Volumio (Jukebox)
   * OpenMediaVault (NAS)
   * Wallabag (Pocket-Alternative)
+  * [RetroPie](https://retropie.org.uk/)
 * Entwicklung
   * Gitea (Git Repository Manager)
   * [Octoprint](https://octoprint.org/)
