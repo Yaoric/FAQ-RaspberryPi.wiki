@@ -6,6 +6,7 @@ Was sind die häufigsten Anwendungsfälle?
   * [RasperryMatic, RedMatic](https://raspberrymatic.de/de/home/)
   * [FHEM](https://fhem.de/)
   * [Grafana](https://grafana.com/)
+  * [Node-RED](https://nodered.org/docs/getting-started/raspberrypi)
 * Netzwerk
   * [Adguard Home](https://adguard.com/de/adguard-home/overview.html)
   * [PiHole](https://pi-hole.net/)
@@ -25,6 +26,7 @@ Was sind die häufigsten Anwendungsfälle?
   * OpenMediaVault (NAS)
   * Wallabag (Pocket-Alternative)
   * [RetroPie](https://retropie.org.uk/)
+  * [Rezeptedatenbank](https://docs.tandoor.dev/install/manual/)
 * Entwicklung
   * Gitea (Git Repository Manager)
   * [Octoprint](https://octoprint.org/)
