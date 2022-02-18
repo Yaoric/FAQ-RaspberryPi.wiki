@@ -27,6 +27,7 @@ Was sind die häufigsten Anwendungsfälle?
   * Wallabag (Pocket-Alternative)
   * [RetroPie](https://retropie.org.uk/)
   * [Rezeptedatenbank](https://docs.tandoor.dev/install/manual/)
+  * [Jellyfin](https://jellyfin.org/) (Free Software Media System)
 * Entwicklung
   * Gitea (Git Repository Manager)
   * [Octoprint](https://octoprint.org/)
