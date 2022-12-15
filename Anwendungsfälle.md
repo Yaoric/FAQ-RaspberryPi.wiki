@@ -7,6 +7,7 @@ Was sind die häufigsten Anwendungsfälle?
   * [FHEM](https://fhem.de/)
   * [Grafana](https://grafana.com/)
   * [Node-RED](https://nodered.org/docs/getting-started/raspberrypi)
+
 * Netzwerk
   * [Adguard Home](https://adguard.com/de/adguard-home/overview.html)
   * [PiHole](https://pi-hole.net/)
@@ -14,6 +15,7 @@ Was sind die häufigsten Anwendungsfälle?
   * Unifi-Controller
   * Icinga (Netzwerkmonitoring)
   * CheckMk
+
 * Anwendungen
   * [Bitwarden](https://bitwarden.com/)
   * Vaultwarden
@@ -28,6 +30,7 @@ Was sind die häufigsten Anwendungsfälle?
   * [RetroPie](https://retropie.org.uk/)
   * [Rezeptedatenbank](https://docs.tandoor.dev/install/manual/)
   * [Jellyfin](https://jellyfin.org/) (Free Software Media System)
+
 * Entwicklung
   * Gitea (Git Repository Manager)
   * [Octoprint](https://octoprint.org/)
