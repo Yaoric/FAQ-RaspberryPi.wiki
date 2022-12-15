@@ -10,7 +10,7 @@ Was sind die häufigsten Anwendungsfälle?
 * Netzwerk
   * [Adguard Home](https://adguard.com/de/adguard-home/overview.html)
   * [PiHole](https://pi-hole.net/)
-  * WireGuard-APN
+  * [WireGuard-VPN](https://pivpn.io/)
   * Unifi-Controller
   * Icinga (Netzwerkmonitoring)
   * CheckMk
@@ -22,8 +22,8 @@ Was sind die häufigsten Anwendungsfälle?
   * Calibre (eBook-Manager)
   * AirPlay/Spotify-Empfänger
   * Kodi (LibreELEC)
-  * Volumio (Jukebox)
-  * OpenMediaVault (NAS)
+  * [Volumio](https://volumio.com/en/) (Jukebox)
+  * [OpenMediaVault](https://www.openmediavault.org/) (NAS)
   * Wallabag (Pocket-Alternative)
   * [RetroPie](https://retropie.org.uk/)
   * [Rezeptedatenbank](https://docs.tandoor.dev/install/manual/)
@@ -31,4 +31,4 @@ Was sind die häufigsten Anwendungsfälle?
 * Entwicklung
   * Gitea (Git Repository Manager)
   * [Octoprint](https://octoprint.org/)
-  * Kubernetes Cluster
+  * [Kubernetes Cluster](https://k3s.io/)
