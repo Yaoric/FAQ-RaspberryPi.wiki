@@ -31,6 +31,7 @@ Was sind die häufigsten Anwendungsfälle?
   * [Rezeptedatenbank](https://docs.tandoor.dev/install/manual/)
   * [Jellyfin](https://jellyfin.org/) (Free Software Media System)
   * [Phoniebox](https://github.com/MiczFlor/RPi-Jukebox-RFID)
+  * [syncosync](https://syncosync.org) (synchronisiertes P2P-Backup)
 
 * Entwicklung
   * Gitea (Git Repository Manager)
