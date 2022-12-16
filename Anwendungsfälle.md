@@ -30,6 +30,7 @@ Was sind die häufigsten Anwendungsfälle?
   * [RetroPie](https://retropie.org.uk/)
   * [Rezeptedatenbank](https://docs.tandoor.dev/install/manual/)
   * [Jellyfin](https://jellyfin.org/) (Free Software Media System)
+  * [Phoniebox](https://github.com/MiczFlor/RPi-Jukebox-RFID)
 
 * Entwicklung
   * Gitea (Git Repository Manager)
